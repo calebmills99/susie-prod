@@ -1,0 +1,16 @@
+llm-project/
+├── data/
+│   ├── raw/               # Original files (DON'T TOUCH)
+│   ├── processed/         # Cleaned/preprocessed data
+│   └── versioned/         # Versioned datasets
+├── models/
+│   ├── checkpoints/       # Training checkpoints
+│   └── outputs/           # Final models
+├── scripts/
+│   ├── prepare_data.py    # Data preprocessing
+│   ├── train.py           # Training script
+│   └── infer.py           # Inference script
+├── logs/                  # Training logs
+├── pyproject.toml         # Project config
+├── requirements.txt       # Dependencies
+└── README.md              # This file
